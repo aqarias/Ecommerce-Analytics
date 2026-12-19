@@ -1,0 +1,8 @@
+Metric,Value
+Total Deliveries Analysed,96470.0
+Average Delivery Days,12.56
+On-Time Deliveries,88644.0
+Late Deliveries,7826.0
+On-Time Percentage,91.89
+Late Percentage,8.11
+Average Delay Days,-11.18

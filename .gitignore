@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+tempCodeRunnerFile.py
+.DS_Store
+Thumbs.db
+
+*.twbr
+*.tmp
