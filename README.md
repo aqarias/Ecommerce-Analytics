@@ -75,3 +75,44 @@ E-Commerce Analytics Portfolio Project
 ### Customer Review Analysis
 ![Customer Reviews](reports/customer_reviews_chart.png)
 
+
+## SQL Business Analysis
+
+A SQLite database was created using all 9 Olist datasets, containing over 1.3 million records.
+
+**Database:** SQLite  
+**Database creation:** Python (`sqlite3`, `pandas`)
+
+### SQL Analysis Performed
+
+The project includes 8 SQL queries covering:
+
+1. Overall business performance
+2. Monthly revenue analysis
+3. Top 10 product categories
+4. Payment method analysis
+5. Customer state analysis
+6. Delivery performance
+7. Customer review analysis
+8. Average order value
+
+### Key SQL Findings
+
+| Metric | Result |
+|---|---:|
+| Delivered Orders | 96,478 |
+| Delivered Revenue | R$13.22 Million |
+| Average Order Value | R$137.04 |
+| On-Time Delivery | 91.89% |
+| Top Category | Health & Beauty |
+| Top Payment Method | Credit Card |
+| Top Customer State | São Paulo |
+| Five-Star Reviews | 57.78% |
+
+### SQL Files
+
+- `sql/analysis_queries.sql` – Business analysis queries.
+- `python/load_sql_database.py` – Imports CSV datasets into SQLite.
+- `python/run_sql_analysis.py` – Executes SQL queries and displays results.
+
+The SQLite database can be recreated locally by running the database loader script.
