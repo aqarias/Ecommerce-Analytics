@@ -57,3 +57,21 @@ E-Commerce Analytics Portfolio Project
 ## 📊 Excel Business Intelligence Dashboard
 
 ![Excel Dashboard](screenshots/excel_dashboard.png)
+
+## 🐍 Python Data Analysis & Visualizations
+
+### Monthly Sales Trend
+![Monthly Sales](reports/monthly_sales_chart.png)
+
+### Top 10 Product Categories
+![Top Categories](reports/top_categories_chart.png)
+
+### Delivery Performance
+![Delivery Analysis](reports/delivery_performance_chart.png)
+
+### Payment Method Analysis
+![Payment Analysis](reports/payment_methods_chart.png)
+
+### Customer Review Analysis
+![Customer Reviews](reports/customer_reviews_chart.png)
+
