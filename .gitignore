@@ -7,3 +7,5 @@ Thumbs.db
 
 *.twbr
 *.tmp
+
+sql/ecommerce.db
