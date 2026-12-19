@@ -78,7 +78,7 @@ E-Commerce Analytics Portfolio Project
 
 ## SQL Business Analysis
 
-A SQLite database was created using all 9 Olist datasets, containing over 1.3 million records.
+A SQLite database was created using all 9 Olist datasets, containing 1,289,091 records.
 
 **Database:** SQLite  
 **Database creation:** Python (`sqlite3`, `pandas`)
@@ -116,3 +116,4 @@ The project includes 8 SQL queries covering:
 - `python/run_sql_analysis.py` – Executes SQL queries and displays results.
 
 The SQLite database can be recreated locally by running the database loader script.
+
