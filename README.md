@@ -53,3 +53,7 @@ Brazilian E-Commerce Public Dataset by Olist.
 
 ## Author
 E-Commerce Analytics Portfolio Project
+
+## 📊 Excel Business Intelligence Dashboard
+
+![Excel Dashboard](screenshots/excel_dashboard.png)
